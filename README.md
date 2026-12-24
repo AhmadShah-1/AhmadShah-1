@@ -20,11 +20,11 @@
 <h2>🔧 Skills & Expertise</h2>
 
 <ul>
-  <li>💻 <strong>Programming Languages:</strong> Python, JavaScript, Swift, Java</li>
-  <li>🌐 <strong>Web Development:</strong> HTML, CSS, Node.js, Express.js</li>
-  <li>🤖 <strong>Machine Learning & AI:</strong> Computer Vision, AI Model Training</li>
-  <li>🗄️ <strong>Databases:</strong> MongoDB</li>
-  <li>🔧 <strong>Tools & Frameworks:</strong> Arduino, OpenCV, TensorFlow</li>
+  <li> <strong>Programming Languages:</strong> Python, JavaScript, Swift, Java</li>
+  <li> <strong>Web Development:</strong> HTML, CSS, Node.js, Express.js</li>
+  <li> <strong>Machine Learning & AI:</strong> Computer Vision, AI Model Training</li>
+  <li> <strong>Databases:</strong> MongoDB</li>
+  <li> <strong>Tools & Frameworks:</strong> Arduino, OpenCV, TensorFlow</li>
 </ul>
 
 ---
